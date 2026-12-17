@@ -33,10 +33,10 @@
 ## 三、维护日志
 
 ### 2026-12-17
-- **LineageOS 上游同步**（）：
-  - 合入 （）提交 （，原作者 WenHao2130，源自小米开源驱动适配），支持依据硬件 ID 自动选择机型 BDF 与 ；
-- **高通 CLO  探测核验**：
-  - 已跟踪的 9 项 CLO  子系统均仍处于 2026-11-24 基线标签，暂无新增标签； 维持既有跳过策略。
+- **LineageOS 上游同步**（`52c364009d`）：
+  - 合入 `LineageOS/android_kernel_xiaomi_sm8550-modules`（`lineage-24.0`）提交 `05be5de690`（`wlan: cnss2: Select xiaomi bdf and regdb using hardware ID`，原作者 WenHao2130，源自小米开源驱动适配），支持依据硬件 ID 自动选择机型 BDF 与 `regdb_xiaomi.bin`；
+- **高通 CLO `batch-kailua` 探测核验**：
+  - 已跟踪的 9 项 CLO `KAILUA` 子系统均仍处于 2026-11-24 基线标签，暂无新增标签；`securemsm-kernel` 维持既有跳过策略。
 
 ### 2026-11-26
 - **CI 规范整理**：
